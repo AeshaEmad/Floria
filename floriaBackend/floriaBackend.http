@@ -1,0 +1,6 @@
+@floriaBackend_HostAddress = http://localhost:5100
+
+GET {{floriaBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
